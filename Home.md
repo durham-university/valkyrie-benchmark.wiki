@@ -1,1 +1,1 @@
-Welcome to the valkyrie-benchmark wiki!
+[[Benchmark results|Benchmark-results]]
