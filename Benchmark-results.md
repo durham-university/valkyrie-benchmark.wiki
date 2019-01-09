@@ -6,6 +6,7 @@ All back ends were left at the default settings they come in in Ubuntu. Fcrepo\_
 
 Note that in nearly all cases the standard deviation of iteration duration is quite high so small changes may be attributable to randomness rather than any real difference in performance.
 
+These results are from tests with Valkyrie 1.2.1.
 
 ## Description of benchmarks
 
